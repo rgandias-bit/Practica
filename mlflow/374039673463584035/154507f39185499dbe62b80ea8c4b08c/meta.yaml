@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/374039673463584035/154507f39185499dbe62b80ea8c4b08c/artifacts
+end_time: 1774910702544
+entry_point_name: ''
+experiment_id: '374039673463584035'
+lifecycle_stage: active
+run_id: 154507f39185499dbe62b80ea8c4b08c
+run_name: rogue-auk-571
+run_uuid: 154507f39185499dbe62b80ea8c4b08c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1774910698822
+status: 3
+tags: []
+user_id: root
