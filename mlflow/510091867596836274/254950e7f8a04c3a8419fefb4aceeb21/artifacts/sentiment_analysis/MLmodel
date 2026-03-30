@@ -1,0 +1,20 @@
+artifact_path: sentiment_analysis
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.13
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.3.1
+mlflow_version: 2.19.0
+model_size_bytes: 1151403
+model_uuid: 45666cb420fd48abaf308dfab932d2e5
+run_id: 254950e7f8a04c3a8419fefb4aceeb21
+utc_time_created: '2026-03-30 22:42:23.021170'

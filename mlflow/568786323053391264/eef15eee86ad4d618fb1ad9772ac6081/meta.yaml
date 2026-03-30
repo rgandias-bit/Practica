@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/568786323053391264/eef15eee86ad4d618fb1ad9772ac6081/artifacts
+end_time: 1774910529237
+entry_point_name: ''
+experiment_id: '568786323053391264'
+lifecycle_stage: active
+run_id: eef15eee86ad4d618fb1ad9772ac6081
+run_name: intelligent-roo-394
+run_uuid: eef15eee86ad4d618fb1ad9772ac6081
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1774910527631
+status: 3
+tags: []
+user_id: root

@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/568786323053391264/a06411dbddcc459bb01fda64183dba1d/artifacts
+end_time: 1774910537577
+entry_point_name: ''
+experiment_id: '568786323053391264'
+lifecycle_stage: active
+run_id: a06411dbddcc459bb01fda64183dba1d
+run_name: victorious-owl-733
+run_uuid: a06411dbddcc459bb01fda64183dba1d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1774910529319
+status: 3
+tags: []
+user_id: root
